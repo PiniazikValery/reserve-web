@@ -1,0 +1,7 @@
+"Client account","Row type","Date","Beneficiary/Payer","Details","Amount","Currency","Debit/Credit","Transfer reference","Transaction type","Reference number","Document number",""
+"LT007300000000000001","10","09.10.2026","","Opening balance","2111.33","EUR","K","","AS","","",""
+"LT007300000000000001","20","09.10.2026","MAXIMA LT, UAB","PIRKINIO GRĄŽINIMAS 5168******1234 2026.10.09 MAXIMA XX","10.00","EUR","K","2026100900000007","K","","",""
+"LT007300000000000001","20","10.10.2026","","Paslaugų plano mokestis","1.45","EUR","D","2026101000000008","M","","",""
+"LT007300000000000001","20","15.10.2026","IKI, UAB","PIRKINYS 5168******1234 2026.10.15 IKI VILNIUS","12.40","EUR","D","2026101500000011","K","","",""
+"LT007300000000000001","20","20.10.2026","LIDL LIETUVA","PIRKINYS 5168******1234 2026.10.20 LIDL VILNIUS","23.10","EUR","D","2026102000000012","K","","",""
+"LT007300000000000001","86","20.10.2026","","Closing balance","2084.38","EUR","K","","LS","","",""

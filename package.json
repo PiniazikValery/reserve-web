@@ -1,0 +1,27 @@
+{
+  "name": "reserve-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.3",
+    "preact": "10.27.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.54.2",
+    "@preact/preset-vite": "2.10.6",
+    "@types/node": "^22.19.1",
+    "@xmldom/xmldom": "0.9.12",
+    "typescript": "5.9.3",
+    "vite": "6.4.6",
+    "vitest": "3.2.7"
+  }
+}
